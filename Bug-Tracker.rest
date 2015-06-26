@@ -2,8 +2,11 @@
 Please use the following format for modpack bugs:
 
 **What steps will reproduce the problem?**
+
 1)
+
 2)
+
 3)
 etc.
 
