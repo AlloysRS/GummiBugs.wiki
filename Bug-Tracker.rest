@@ -8,6 +8,7 @@ Please use the following format for modpack bugs:
 2)
 
 3)
+
 etc.
 
 **What is meant to happen? What happens instead?**
