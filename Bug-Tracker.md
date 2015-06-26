@@ -1,18 +1,18 @@
 # Using the bug tracker:
-## Please use the following format for modpack bugs:
+Please use the following format for modpack bugs:
 
-What steps will reproduce the problem?
+**What steps will reproduce the problem?**
 1)
 2)
 3)
 etc.
 
-What is meant to happen? What happens instead?
+**What is meant to happen? What happens instead?**
 
-What version of the modpack are you using?
+**What version of the modpack are you using?**
 
-Are you playing on a server?
+**Are you playing on a server?**
 
-If you have an error log please provide a pastebin link:
+**If you have an error log please provide a pastebin link:**
 
 Please provide any additional information below.
