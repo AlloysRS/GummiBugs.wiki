@@ -1,4 +1,4 @@
-Using the bug tracker:
+# Using the bug tracker:
 
 Please use the following format for modpack bugs:
 
