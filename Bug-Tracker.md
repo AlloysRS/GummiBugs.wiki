@@ -1,10 +1,5 @@
 # Using the bug tracker:
-
-Please use the following format for modpack bugs:
-
-
-
-Please use this format to report a bug:
+## Please use the following format for modpack bugs:
 
 What steps will reproduce the problem?
 1)
